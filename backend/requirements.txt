@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+requests
+pytest
+python-dotenv
+PyYAML
+transformers
+torch
+scikit-learn
+beautifulsoup4
+uvicorn[standard]
+newspaper3k
+lxml
+sentencepiece
